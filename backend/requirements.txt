@@ -1,0 +1,28 @@
+# Core AI SDK
+google-genai>=1.0.0
+
+# Data Validation & Settings Management
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+
+# Layer 2: Market Data & Quantitative Math
+yfinance>=0.2.50
+pandas>=2.2.0
+
+# Layer 3+: Agentic Graph Orchestration
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# Layer 4: RAG & Vector Database
+chromadb>=0.5.0
+
+# Layer 6: FastAPI Web Server
+fastapi>=0.110.0
+uvicorn>=0.28.0
+
+
+passlib>=1.7.4
+bcrypt>=4.0.0
+PyJWT>=2.8.0
